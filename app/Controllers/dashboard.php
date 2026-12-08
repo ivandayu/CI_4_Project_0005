@@ -17,10 +17,10 @@ class Dashboard extends BaseController
     public function index()
     {
         $data = $this->dataMahasiswa();
-        $data['title']     = 'Dashboard';
-        $data['jmlMatkul'] = 6;
-        $data['jmlTugas']  = 4;
-        $data['semester']  = 3;
+        $data['title']      = 'Dashboard';
+        $data['jmlMatkul']  = 6;
+        $data['jmlTugas']   = 4;
+        $data['semester']   = 3;
 
         return view('dashboard', $data);
     }
